@@ -1,0 +1,47 @@
+name: Test release as a Lake dependency
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  import-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch v1.0.0 and build a downstream import
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          mkdir "$RUNNER_TEMP/nrrg-release-check"
+          cd "$RUNNER_TEMP/nrrg-release-check"
+
+          curl -fsSL \
+            https://raw.githubusercontent.com/NRRG-IR/lean-library/v1.0.0/lean-toolchain \
+            -o lean-toolchain
+
+          curl -fsSL \
+            https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+            -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
+          export PATH="$HOME/.elan/bin:$PATH"
+
+          cat > lakefile.toml <<'TOML'
+          name = "nrrg_release_check"
+          defaultTargets = ["Smoke"]
+
+          [[lean_lib]]
+          name = "Smoke"
+
+          [[require]]
+          name = "NRRG"
+          git = "https://github.com/NRRG-IR/lean-library.git"
+          rev = "v1.0.0"
+          TOML
+
+          printf '%s\n' 'import NRRG.Foundations.HitSet.Core' > Smoke.lean
+
+          lake update
+          lake build
