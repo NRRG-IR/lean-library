@@ -1,0 +1,1422 @@
+name = "NRRG"
+allowNonModules = true
+version = "1.0.0"
+keywords = ["math", "information-retrieval"]
+defaultTargets = [
+  "NRRG.Calibration.Feasible.Benchmark.Partition",
+  "NRRG.Foundations.Chain.NRRGChainAPFactorization",
+  "NRRG.Foundations.Chain.NRRGChainAntagonistEquilibria",
+  "NRRG.Foundations.Chain.NRRGChainPositiveHits",
+  "NRRG.Foundations.Chain.NRRGChainNonnegativeHits",
+  "NRRG.Foundations.Chain.NRRGChainHitOrderWeighting",
+  "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.SquareRootYoungCriterion",
+  "NRRG.Cutoff.PolynomialSuperlinear.Bridge",
+  "NRRG.Cutoff.Superpolynomial.Growth",
+]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc1"
+
+[[lean_lib]]
+name = "NRRG.Foundations.Chain.NRRGChainAPFactorization"
+
+[[lean_lib]]
+name = "NRRG.Foundations.Chain.NRRGChainAntagonistEquilibria"
+
+[[lean_lib]]
+name = "NRRG.Foundations.Chain.NRRGChainPositiveHits"
+
+[[lean_lib]]
+name = "NRRG.Foundations.Chain.NRRGChainNonnegativeHits"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Inclusion.APInteraction"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Inclusion.APInteractionHarmonic"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Inclusion.APInteractionMass"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Inclusion.APMassHarmonic"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Uniform.AmplitudeMonotonicity"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Risk.AntagonistRisk"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Benchmark.Aggregation"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Benchmark.Consistency"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Benchmark.Containment"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Benchmark.Cutoff"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Benchmark.Equilibrium"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Benchmark.EventualOptimality"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Benchmark.FiniteGrid"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Benchmark.GlobalContainment"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Benchmark.HeterogeneityCost"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Benchmark.HeterogeneityGeometry"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Benchmark.OptimalValue"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Benchmark.Optimality"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Benchmark.Partition"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Benchmark.RefinedAggregation"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Benchmark.UniformRisk"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Benchmark.Variance"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Benchmark.WeightedVariance"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Boundary.Coercivity"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Boundary.Floor"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Boundary.Logarithm"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Boundary.WeightLimits"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Risk.CanonicalEquilibrium"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Boundary.CompactContainment"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Uniform.ConcentrationMonotonicity"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Risk.DegreeRisk"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Harmonic.EulerAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Harmonic.EulerReflection"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Harmonic.EulerSums"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Capacity.ExactCapacity"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Capacity.ExactCapacityOptimality"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.FixedDeficit.Bracketing"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.FixedDeficit.Compactness"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.FixedDeficit.Domination"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.FixedDeficit.Equilibrium"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.FixedDeficit.Geometric"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.FixedDeficit.Global"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.FixedDeficit.Minimizer"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.FixedDeficit.Normalization"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.FixedDeficit.Profiles"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.FixedDeficit.Recovery"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.FixedDeficit.Risk"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.FixedDeficit.Subsequence"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.FixedDeficit.Summation"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.FixedSurplus.Global"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.FixedSurplus.Risk"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.FixedSurplus.Weights"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Risk.GlobalConsistency"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Risk.GlobalOptimality"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Capacity.GrowingDeficit"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Harmonic.Coercivity"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Harmonic.Concentration"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Harmonic.Limits"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Harmonic.Risk"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Inclusion.Law"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Inclusion.Moments"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Inclusion.Specialization"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Core.Law"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Risk.MSELimits"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Risk.MSETransfer"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Uniform.MovingPowerBounds"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Uniform.MovingWeightLimits"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Harmonic.NegativeHarmonic"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Risk.ProxyLimits"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Risk.ProxyRisk"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Refined.Consistency"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Refined.Degree"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Refined.EffectiveRank"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Refined.Equilibrium"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Refined.Risk"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Risk.RelativeRisk"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Core.ScoreMoments"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Subcapacity.APVariance"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Subcapacity.BiasLimit"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Subcapacity.MeasureTransfer"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Subcapacity.Measures"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Subcapacity.Reduction"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Supercapacity.Amplitude"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Supercapacity.ProxyRisk"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.APVariance"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.ActualCoercivity"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.Asymptotics"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.BiasLimit"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.CoercivityFoundations"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.CompactContainment"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.Consistency"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.Convexity"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.DeficitAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.Degree"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.Duality"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.DualityGap"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.Equilibrium"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.Equivalence"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.Geometry"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.HigherAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.Improvement"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.InclusionLimits"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.OptimalValue"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.ReductionMeasures"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.RefinedAmplitude"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.RefinedDecomposition"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.RefinedRisk"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.ResidualLimits"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.SharpSensitivity"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.UniformActualRisk"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.UniformAmplitude"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.UniformCompensation"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.UniformConcentration"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.UniformRisk"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.VarianceTransfer"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Surplus.WeightedVariance"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Risk.UnconditionalRisk"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Risk.UnifiedMSETransfer"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Core.UnifiedProportional"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Uniform.Compensation"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Uniform.Harmonic"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Uniform.LowerBound"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Uniform.Risk"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Feasible.Core.WeightedMean"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.Feasible.Limits"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Finite.APExpectation"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Finite.APMeanHarmonic"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Finite.APNRRGCovariance"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Finite.APNRRGCrossMomentContraction"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Finite.APNRRGCrossMomentHarmonic"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Finite.APNRRGCrossMomentRows"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Finite.APVariance"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Finite.APVariancePositive"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Finite.NRRGMoments"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Finite.ReductionOrdering"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Finite.Reductions"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Finite.ResidualBiasVariance"
+
+[[lean_lib]]
+name = "NRRG.Foundations.Chain.NRRGChainHitOrderWeighting"
+
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Logarithmic.ActualGapLogDecay"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.AsymptoticGapMargins"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.BenchmarkBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.BenchmarkExactMoment"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Ceiling.Bounds"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Ceiling.DenominatorTransfer"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Ceiling.Feasibility"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Ceiling.LogLinearization"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Ceiling.LogTwoScaleEnvelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Ceiling.LogUniformEnvelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Ceiling.MomentTermTransfer"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Ceiling.SecondMomentEnvelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Core.DiagonalWeights"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Core.ExactMoment"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.ExponentGapCertificate"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.FourRank.CoefficientBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.FourRank.CoefficientExact"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.FourRank.Reduction"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.FourRank.LogCutoffUnconditional"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.FullFiniteSecondMomentEnvelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.HarmonicUpperBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.HarmonicVariance"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.HigherSupport.Envelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.HigherSupport.ExplicitBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.HigherSupport.MomentEnvelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Core.HockeyStick"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Logarithmic.LogCutoffTransfer"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Logarithmic.LogElementaryEnvelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Logarithmic.LogFractionalPowerEnvelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Logarithmic.LogLinearDecayLimit"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Logarithmic.LogPowerMarginArithmetic"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Logarithmic.LogSquaredDecayCertificate"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Logarithmic.LogSquaredDecayLimit"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Logarithmic.LogSquaredPowerEnvelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.MixedMoment.ParameterizedYoung"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.MixedMoment.RiskSandwich"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.MixedMoment.YoungBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Normalized.ActualGapBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Normalized.EnvelopeIdentity"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Normalized.EnvelopeLimit"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Normalized.ExponentIdentities"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Normalized.FiniteBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Normalized.FiniteEnvelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Normalized.PowerDenominators"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.QuadraticCutoffCertificate"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Core.RankBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.AsymptoticMinimizingSequences"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.AsymptoticSandwich"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.AsymptoticUniqueness"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.BoundedMomentCriterion"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.CanonicalMomentIdentification"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.CanonicalWeightedTransfer"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.ExplicitRegularization"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.GlobalAsymptoticMinimum"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.GlobalInfimumConvergence"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.LogarithmicProfileTransfer"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.OriginalMSETransfer"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.PolynomialTransfer"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.RegularizedYoungCriterion"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.ReverseBoundednessTransfer"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.SquareRootYoungCriterion"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.TwoSidedEquivalence"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.UnconditionalAsymptoticOptimality"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.UnconditionalLogarithmicBoundedness"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.UnnormalizedInfimum"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.VariationalStability"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.WeightIdentification"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.WeightIdentificationExact"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.WeightedTransfer"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Risk.WeightedYoung"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Sampling.CoefficientCertificates"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Sampling.DenominatorPositivity"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.Moment"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.BoundInterface"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.CompactEnvelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.ConsolidatedCutoff"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.EnvelopeComponents"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.EnvelopePositivity"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.FullLogEnvelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.HarmonicConcavity"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.HarmonicFiniteBounds"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.HarmonicGrowth"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.HarmonicLogBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.HarmonicLogBridge"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.HarmonicMonotonicity"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.HarmonicNormalization"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.LogEnvelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.Negligibility"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.Perturbations"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.HigherSupport.SharpHigherSupportMoment"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Support.SingletonInnerSum"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Support.SingletonLogCutoffBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Support.SingletonOuterSum"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Support.SingletonSupport"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Core.SquaredRankBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Support.Cardinality"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Support.Decomposition"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Support.Factorization"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Support.Positivity"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Support.Weights"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.ActualSixInteractions"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.CanonicalFibers"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.CanonicalSupportCorrespondence"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.CoefficientBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.CoefficientExact"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.ConverseTripleClassification"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.CorrectedLocalEnumeration"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.DescendingMomentContribution"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.DescendingOrientationGeometry"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.DiagonalAggregate"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.DiagonalEnvelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.DiagonalMomentContribution"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.DiagonalRestriction"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.DiagonalSharpBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.DiagonalSymmetry"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.ExclusiveOverlap"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.FiberExplicitEnumeration"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.FiberPartition"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.FiberSumReindexing"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.FiberWeightedEvaluation"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.FinTripleSum"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.FullMomentEnvelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.Geometry"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.GlobalLinearBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.GlobalSixEnvelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.LargestRankSum"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.LocalAlgebra"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.LocalOrientationTransfer"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.LogCutoffCertificate"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.LogCutoffUnconditional"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.MassPartition"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.MiddleRankSum"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.MultiplicityKernel"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.MultiplicitySum"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.OrderedSupportUniqueness"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.OrientationComparison"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.OrientationEnvelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.OrientationMass"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.OrientationSymmetry"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.Overlap"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.SharpMassEnvelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.SixCaseClassification"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.StructuralPartition"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.TripleSupportBridge"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.UniqueOverlap"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.ThreeRank.WeightedGlobalBridge"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.AggregateEvaluation"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.Classification"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.CoefficientExact"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.CoefficientTransfer"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.CoordinateMass"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.DescendingSupport"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.Envelope"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.ExactEvaluation"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.FiniteEnumeration"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.Geometry"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.GlobalExact"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.HarmonicSquare"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.InteractionTerms"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.LocalMass"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.LogCutoffBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.MomentContribution"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.NonzeroClassification"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.NormalizedHarmonic"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.RestrictedMass"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.RestrictedTerms"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.SharpCoefficient"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.SupportPartition"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.SurjectiveRepresentatives"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.UniqueRepresentatives"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.WeightAggregate"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.TwoRank.WeightTable"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.SecondMoment.UniformBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.AP.Core.UnrestrictedWeightIdentity"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Bridge"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Core.DegreeLimits"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Moments"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Core.AveragedNumerator"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Coefficients.BinomialFactorialBridge"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Equilibrium.CanonicalDecaySequentialStability"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Equilibrium.CanonicalDecayStability"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Equilibrium.CanonicalDecayUniqueness"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Equilibrium.CanonicalEquilibriumAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Coefficients.CoefficientAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Coefficients.CoefficientPositivity"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Coefficients.CoefficientPurePower"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Asymptotics.ComponentLimitTransfer"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Concentration.CoefficientSandwich"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Concentration.Factorization"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Concentration.FirstCriticalAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Concentration.IntermediateAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Concentration.SecondCriticalAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Concentration.SubcriticalAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Concentration.SupercriticalAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Conditional.Boundary"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Conditional.HarmonicReduction"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Conditional.Moment"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Conditional.Split"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Logarithmic.CriticalLogarithmicDivergence"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Sampling.CeilingBounds"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Sampling.RatioConvergence"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Diagonal.FirstCriticalAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Diagonal.IntermediateAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Diagonal.OffDiagonal"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Diagonal.OffDiagonalPolynomialSplit"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Diagonal.PowerScale"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Diagonal.SecondCriticalAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Diagonal.SubcriticalAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Diagonal.SupercriticalAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Diagonal.VaryingAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Equilibrium.FixedExponentRelativeSuperiority"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Equilibrium.GlobalFixedExponentDichotomy"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.AmplificationCritical"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.AmplificationRelativeDensity"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.AmplificationSubcritical"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.AmplificationSupercritical"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.AmplificationSupercriticalRate"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.Concentration"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.CriticalAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.Scaling"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.Deficit"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.DiscreteConcavity"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.DyadicBlockBounds"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.DyadicDoubling"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.EnergyBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.ExponentComparison"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.FiniteTailIntegralComparison"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.GlobalPowerBounds"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.GrowthBounds"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.IncrementBounds"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.InfiniteTailBounds"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.IntegralComparisonReduction"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.IteratedDyadicBounds"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.LogIntegralComparison"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.MeanAntitone"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.MeanDecay"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.MomentLowerBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.MomentUpperBound"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.NormalizedBounds"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.PowerAntiderivativeMonotonicity"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.PowerIntegralBridge"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.Subadditivity"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.SubcriticalAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.SupercriticalConvergence"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.SupercriticalTailAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.TailEndpointBounds"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.TailIdentity"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.VaryingAmplification"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.VaryingSubcritical"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.VaryingSupercritical"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.ZeroAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.ZeroExponent"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.ZetaIdentification"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Coefficients.HitCountCoefficientAverages"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Coefficients.HitCountPowerSums"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Sampling.InverseCutoffRatio"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Logarithmic.AbsoluteCoercivity"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Logarithmic.AsymptoticOptimality"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Logarithmic.BarycentricEquilibrium"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Logarithmic.CenteredStability"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Logarithmic.ComponentAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Logarithmic.DirectionalDivergence"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Logarithmic.Equilibrium"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Logarithmic.EquilibriumCoefficients"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Logarithmic.IntrinsicProfile"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Logarithmic.LimitProfile"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Logarithmic.Localization"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Logarithmic.PerturbationTransfer"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Logarithmic.RefinedTrajectory"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Logarithmic.RelativeProfile"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.OffDiagonal.CriticalSupercriticalAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.OffDiagonal.PowerScale"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.OffDiagonal.SecondOrder"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.OffDiagonal.SubcriticalAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.OffDiagonal.VaryingAsymptotics"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Sampling.PairInclusion"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.PolynomialHarmonicDeficit"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.PolynomialHarmonicFormula"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Core.PositiveDecomposition"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Asymptotics.PositiveLimitDivergence"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.QuadraticHarmonicIdentification"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Core.RankPairExpansion"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.RealReciprocalPowerAntitone"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.ReciprocalPowerIntegralIdentity"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.ReciprocalPowerUnitIntegralBounds"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.ReciprocalPowerUnitIntervalBounds"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Sampling.ShiftedSamplingDensity"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Sampling.SparseCutoffRatio"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Asymptotics.SubcanonicalDivergence"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Asymptotics.SupercanonicalIntermediateDivergence"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Asymptotics.SupercriticalDivergence"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Equilibrium.UnconditionalAsymptoticOptimality"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Equilibrium.UnconditionalCanonicalLocalization"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Harmonic.UnconditionalHarmonicMoment"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Logarithmic.UnconditionalLogarithmicBoundedness"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Asymptotics.UniformSubcanonicalDivergence"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Asymptotics.UniformSupercanonicalDivergence"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Principal.Asymptotics.VanishingCriterion"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.PolynomialSuperlinear.Core.RiskDecomposition"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Proportional.APVarianceLimits"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Proportional.CenteredEquilibrium"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Proportional.CenteredFiniteProfile"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Proportional.CenteredOptimality"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Proportional.CenteredProxyBounds"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Proportional.CenteredProxyTransfer"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Proportional.CenteredUniformGap"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Proportional.MSEEquilibrium"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Proportional.MeanLimits"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Proportional.ReductionLimits"
+
+[[lean_lib]]
+name = "NRRG.Calibration.Proportional.ResidualVarianceLimits"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.Proportional.AsymptoticMinimizingSequences"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.Proportional.AsymptoticOptimality"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.Proportional.GlobalInfimum"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.Superpolynomial.Growth"
+
+[[lean_lib]]
+name = "NRRG.Foundations.Chain.NRRGChainCore"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.Proportional.Core"
+
+[[lean_lib]]
+name = "NRRG.Foundations.HitSet.Core"
+
+[[lean_lib]]
+name = "NRRG.Harmonic.Subcritical.Core"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.Proportional.Reduction.Risk"
+
+[[lean_lib]]
+name = "NRRG.Harmonic.PowerSums"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.Proportional.Moments"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.Proportional.Variance"
+
+[[lean_lib]]
+name = "NRRG.Cutoff.Proportional.Convergence"

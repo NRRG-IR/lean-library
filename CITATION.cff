@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite NRRG Lean Library — Collection I, version 1.0.0 (2026)."
+title: "NRRG Lean Library — Collection I"
+type: software
+authors:
+  - given-names: "Filipe Albuquerque Ito"
+    family-names: "Russo"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/NRRG-IR/lean-library"
+doi: "10.5281/zenodo.24755319"
